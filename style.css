@@ -1,0 +1,64 @@
+body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 50px;
+            text-align: center; 
+            background: linear-gradient(to bottom, #f8b8d4 0%, #d4a5e5 100%); /* Pink to violet gradient */
+            color: #333;
+            background-image: url('hellokitty.jpg');
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 10px;
+        }
+        .section {
+            text-align: left; 
+            margin-bottom: 60px;
+            padding: 100px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border: 20px solid #e0aaff; /* Violet accent */
+            
+        }
+        h1, h2 {
+            text-align: left;
+            color: #c71585; /* Pink */
+            margin-bottom: 0.5px;
+        }
+        h1 {
+            font-size: 2.5em;
+        }
+        h2 {
+            font-size: 2.5em;
+        }
+        .highlight {
+            text-align: center; 
+            font-weight: bold;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+        li:before {
+            content: "🌸";
+            position: center;
+            left: 0;
+        }
+        .goals li:before {
+            text-justify: inter-word;
+            content: "";
+        }
+        .goals li {
+            text-justify: inter-word;
+            font-size: 1.5em;
+        }
+        
+        
+        
